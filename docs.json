@@ -4,8 +4,8 @@
   "name": "OneXtel",
   "colors": {
     "primary": "#242c6a",
-    "light": "#C23B34",
-    "dark": "#C23B34"
+    "light": "#242c6a",
+    "dark": "#242c6a"
   },
   "favicon": {
     "light": "/images/Xsymbol.png",
@@ -250,7 +250,7 @@
   ],
   "background": {
     "color": {
-      "light": "#dae6f1",
+      "light": "#ffffff",
       "dark": "#242c6a"
     },
     "decoration": "grid"

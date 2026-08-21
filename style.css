@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400;1,700&display=swap');
+
+:root {
+  --onextel-nav-active-bg: #f7e7ce;
+  --onextel-nav-active-text: #242c6a;
+  --onextel-nav-active-bar: #c23b34;
+  --onextel-nav-hover-bg: #fbf3e6;
+
+  --display: 'Figtree', 'Montserrat', sans-serif;
+  --body: 'Montserrat', sans-serif;
+
+  --font-family-headings-custom: var(--display);
+  --font-family-body-custom: var(--body);
+}
+
+#sidebar-content a[aria-current="page"],
+#navigation-items a[aria-current="page"] {
+  position: relative;
+  background-color: var(--onextel-nav-active-bg) !important;
+  color: var(--onextel-nav-active-text) !important;
+  font-weight: 600;
+}
+
+#sidebar-content a[aria-current="page"]::before,
+#navigation-items a[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.125rem;
+  bottom: 0.125rem;
+  width: 3px;
+  border-radius: 9999px;
+  background-color: var(--onextel-nav-active-bar);
+}
+
+#sidebar-content a:not([aria-current="page"]):hover,
+#navigation-items a:not([aria-current="page"]):hover {
+  background-color: var(--onextel-nav-hover-bg) !important;
+  color: var(--onextel-nav-active-text) !important;
+}
+
+#content-container > span[style*="radial-gradient"] {
+  background: radial-gradient(
+    49.63% 57.02% at 58.99% -7.2%,
+    rgba(247, 231, 206, 0.5) 39.4%,
+    rgba(247, 231, 206, 0) 100%
+  ) !important;
+}
